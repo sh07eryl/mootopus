@@ -19,12 +19,12 @@ type MoodRecord = {
 };
 
 const moods: Mood[] = [
-  { name: 'Happy', color: '#FFD76A', softColor: '#FFF0A8', imageSrc: '/assets/moods/happy.png', red: 255, green: 215, blue: 106 },
-  { name: 'Sad', color: '#629BFF', softColor: '#A9C6FF', imageSrc: '/assets/moods/sad.png', red: 98, green: 155, blue: 255 },
-  { name: 'Angry', color: '#FF315F', softColor: '#FF8CAC', imageSrc: '/assets/moods/angry.png', red: 255, green: 49, blue: 95 },
-  { name: 'Calm', color: '#62D99A', softColor: '#B5EDD0', imageSrc: '/assets/moods/calm.png', red: 98, green: 217, blue: 154 },
-  { name: 'Tired', color: '#A98AFF', softColor: '#D2C1FF', imageSrc: '/assets/moods/tired.png', red: 169, green: 138, blue: 255 },
-  { name: 'Neutral', color: '#F2F0EC', softColor: '#FFFFFF', imageSrc: '/assets/moods/neutral.png', red: 242, green: 240, blue: 236 },
+  { name: 'Happy', color: '#FFD76A', softColor: '#FFF0A8', imageSrc: `${import.meta.env.BASE_URL}assets/moods/happy.png`, red: 255, green: 215, blue: 106 },
+  { name: 'Sad', color: '#629BFF', softColor: '#A9C6FF', imageSrc: `${import.meta.env.BASE_URL}assets/moods/sad.png`, red: 98, green: 155, blue: 255 },
+  { name: 'Angry', color: '#FF315F', softColor: '#FF8CAC', imageSrc: `${import.meta.env.BASE_URL}assets/moods/angry.png`, red: 255, green: 49, blue: 95 },
+  { name: 'Calm', color: '#62D99A', softColor: '#B5EDD0', imageSrc: `${import.meta.env.BASE_URL}assets/moods/calm.png`, red: 98, green: 217, blue: 154 },
+  { name: 'Tired', color: '#A98AFF', softColor: '#D2C1FF', imageSrc: `${import.meta.env.BASE_URL}assets/moods/tired.png`, red: 169, green: 138, blue: 255 },
+  { name: 'Neutral', color: '#F2F0EC', softColor: '#FFFFFF', imageSrc: `${import.meta.env.BASE_URL}assets/moods/neutral.png`, red: 242, green: 240, blue: 236 },
 ];
 
 function findMood(record: MoodRecord): Mood | undefined {
