@@ -1,0 +1,10 @@
+{
+  "description": "Express your mood through a color-changing octopus lamp, with six simple emotion controls and a live display of today’s selected feeling.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
