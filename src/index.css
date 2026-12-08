@@ -268,6 +268,17 @@
   letter-spacing: -0.02em;
 }
 
+.mood-save-status {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.4;
+  letter-spacing: 0.1em;
+}
+
+.mood-save-status.error {
+  color: #ff8cac;
+}
+
 .status-orb {
   width: 28px;
   height: 28px;
